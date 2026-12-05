@@ -1507,6 +1507,8 @@
           </button>
           <input type="file" id="restoreInput" accept=".json,application/json" hidden="" onchange="importBackup(this)">
 
+          
+
           <button type="button" class="btn-dday" onclick="toggleDdayForm()">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
             디데이
@@ -1526,7 +1528,7 @@
       <div class="status-box">
         <div class="name-row">
           <input class="user-name-input" id="nicknameInput" value="오늘의 기록" oninput="updateProfileText('nickname', this.value)" placeholder="이름 입력">
-          <span class="today-pill" id="todayLabel">12월 4일 (금)</span>
+          <span class="today-pill" id="todayLabel">12월 5일 (토)</span>
         </div>
         <div class="status-bubble">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
@@ -1559,12 +1561,12 @@
         <div class="dow">
           <span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span>
         </div>
-        <div class="days" id="daysGrid"><div class="day empty"></div><div class="day empty"></div><div class="day"><span class="d-num">1</span></div><div class="day"><span class="d-num">2</span></div><div class="day"><span class="d-num">3</span></div><div class="day today selected"><span class="d-num">4</span></div><div class="day"><span class="d-num sat">5</span></div><div class="day"><span class="d-num sun">6</span></div><div class="day"><span class="d-num">7</span></div><div class="day"><span class="d-num">8</span></div><div class="day"><span class="d-num">9</span></div><div class="day"><span class="d-num">10</span></div><div class="day"><span class="d-num">11</span></div><div class="day"><span class="d-num sat">12</span></div><div class="day"><span class="d-num sun">13</span></div><div class="day"><span class="d-num">14</span></div><div class="day"><span class="d-num">15</span></div><div class="day"><span class="d-num">16</span></div><div class="day"><span class="d-num">17</span></div><div class="day"><span class="d-num">18</span></div><div class="day"><span class="d-num sat">19</span></div><div class="day"><span class="d-num sun">20</span></div><div class="day"><span class="d-num">21</span></div><div class="day"><span class="d-num">22</span></div><div class="day"><span class="d-num">23</span></div><div class="day"><span class="d-num">24</span></div><div class="day"><span class="d-num">25</span></div><div class="day"><span class="d-num sat">26</span></div><div class="day"><span class="d-num sun">27</span></div><div class="day"><span class="d-num">28</span></div><div class="day"><span class="d-num">29</span></div><div class="day"><span class="d-num">30</span></div><div class="day"><span class="d-num">31</span></div></div>
+        <div class="days" id="daysGrid"><div class="day empty"></div><div class="day empty"></div><div class="day"><span class="d-num">1</span></div><div class="day"><span class="d-num">2</span></div><div class="day"><span class="d-num">3</span></div><div class="day"><span class="d-num">4</span></div><div class="day today selected"><span class="d-num sat">5</span></div><div class="day"><span class="d-num sun">6</span></div><div class="day"><span class="d-num">7</span></div><div class="day"><span class="d-num">8</span></div><div class="day"><span class="d-num">9</span></div><div class="day"><span class="d-num">10</span></div><div class="day"><span class="d-num">11</span></div><div class="day"><span class="d-num sat">12</span></div><div class="day"><span class="d-num sun">13</span></div><div class="day"><span class="d-num">14</span></div><div class="day"><span class="d-num">15</span></div><div class="day"><span class="d-num">16</span></div><div class="day"><span class="d-num">17</span></div><div class="day"><span class="d-num">18</span></div><div class="day"><span class="d-num sat">19</span></div><div class="day"><span class="d-num sun">20</span></div><div class="day"><span class="d-num">21</span></div><div class="day"><span class="d-num">22</span></div><div class="day"><span class="d-num">23</span></div><div class="day"><span class="d-num">24</span></div><div class="day"><span class="d-num">25</span></div><div class="day"><span class="d-num sat">26</span></div><div class="day"><span class="d-num sun">27</span></div><div class="day"><span class="d-num">28</span></div><div class="day"><span class="d-num">29</span></div><div class="day"><span class="d-num">30</span></div><div class="day"><span class="d-num">31</span></div></div>
       </section>
 
       <section class="card">
         <div class="sec-title">
-          <h2 id="todoHeading">12월 4일 (금) 할 일</h2>
+          <h2 id="todoHeading">12월 5일 (토) 할 일</h2>
           <span class="badge-cnt" id="todoCnt">0 / 0</span>
         </div>
 
@@ -1648,7 +1650,7 @@
     <!-- 1) 일별 우리 반 명단 & 빠른 출결 체크 카드 -->
     <section class="card roster-card">
       <div class="sec-title">
-        <h2 id="rosterHeading">12월 4일 (금) 우리 반 출결</h2>
+        <h2 id="rosterHeading">12월 5일 (토) 우리 반 출결</h2>
         <div class="roster-head-actions">
           <span class="badge-cnt" id="rosterTotalCnt">재적 12명</span>
           <button type="button" class="btn-util" id="btnToggleRosterEdit" onclick="toggleRosterEditor()">명단 관리</button>
@@ -1789,7 +1791,7 @@
       <span class="sum-pill etc">보건·상담 0건</span>
     </div>
         <label class="monthly-filter-chk">
-          <input type="checkbox" id="chkOnlyAttRecords" onchange="renderMonthlyAttendance()">
+          <input type="checkbox" id="chkOnlyAttRecords" checked="" onchange="renderMonthlyAttendance()">
           출결 기록 있는 학생만 보기
         </label>
       </div>
@@ -1806,91 +1808,7 @@
               <th>날짜별 상세 내역 (클릭 시 이동)</th>
             </tr>
           </thead>
-          <tbody id="monthlyAttBody"><tr>
-        <td class="m-stu-cell">1번 강예람</td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><div class="m-detail-cell"><span style="color:#c4bbb5; font-size:0.74rem;">특이사항 없음</span></div></td>
-      </tr><tr>
-        <td class="m-stu-cell">2번 고유나</td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><div class="m-detail-cell"><span style="color:#c4bbb5; font-size:0.74rem;">특이사항 없음</span></div></td>
-      </tr><tr>
-        <td class="m-stu-cell">4번 김규빈</td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><div class="m-detail-cell"><span style="color:#c4bbb5; font-size:0.74rem;">특이사항 없음</span></div></td>
-      </tr><tr>
-        <td class="m-stu-cell">5번 오윤슬</td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><div class="m-detail-cell"><span style="color:#c4bbb5; font-size:0.74rem;">특이사항 없음</span></div></td>
-      </tr><tr>
-        <td class="m-stu-cell">6번 ㅇㅇㅇ; 7ㄹㄹㄹ</td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><div class="m-detail-cell"><span style="color:#c4bbb5; font-size:0.74rem;">특이사항 없음</span></div></td>
-      </tr><tr>
-        <td class="m-stu-cell">7번 ###</td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><div class="m-detail-cell"><span style="color:#c4bbb5; font-size:0.74rem;">특이사항 없음</span></div></td>
-      </tr><tr>
-        <td class="m-stu-cell">8번 ####</td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><div class="m-detail-cell"><span style="color:#c4bbb5; font-size:0.74rem;">특이사항 없음</span></div></td>
-      </tr><tr>
-        <td class="m-stu-cell">9번 ####</td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><div class="m-detail-cell"><span style="color:#c4bbb5; font-size:0.74rem;">특이사항 없음</span></div></td>
-      </tr><tr>
-        <td class="m-stu-cell">10번 ###</td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><div class="m-detail-cell"><span style="color:#c4bbb5; font-size:0.74rem;">특이사항 없음</span></div></td>
-      </tr><tr>
-        <td class="m-stu-cell">11번 ####</td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><div class="m-detail-cell"><span style="color:#c4bbb5; font-size:0.74rem;">특이사항 없음</span></div></td>
-      </tr><tr>
-        <td class="m-stu-cell">12번 ₩##</td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><div class="m-detail-cell"><span style="color:#c4bbb5; font-size:0.74rem;">특이사항 없음</span></div></td>
-      </tr><tr>
-        <td class="m-stu-cell">13번 ####</td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><span class="m-cnt-zero">-</span></td>
-        <td><div class="m-detail-cell"><span style="color:#c4bbb5; font-size:0.74rem;">특이사항 없음</span></div></td>
-      </tr></tbody>
+          <tbody id="monthlyAttBody"><tr><td colspan="6" style="padding:18px; color:var(--ink-sub);">12월에 등록된 출결·상담 기록이 없습니다.</td></tr></tbody>
         </table>
       </div>
     </section>
@@ -1905,8 +1823,8 @@
         </div>
 
         <div class="preset-pills" id="smsPresets">
-          <button class="preset-btn active" onclick="selectSmsPreset('absent_period', this)">생리통(결석)</button>
-          <button class="preset-btn" onclick="selectSmsPreset('absent_sick', this)">질병(가정안정)</button>
+          <button class="preset-btn" onclick="selectSmsPreset('absent_period', this)">생리통(결석)</button>
+          <button class="preset-btn active" onclick="selectSmsPreset('absent_sick', this)">질병(가정안정)</button>
           <button class="preset-btn" onclick="selectSmsPreset('absent_hosp', this)">질병(병원진료)</button>
           <button class="preset-btn" onclick="selectSmsPreset('late_arrive', this)">지각신고서</button>
           <button class="preset-btn" onclick="selectSmsPreset('early_leave', this)">조퇴신고서</button>
@@ -1914,7 +1832,7 @@
 
         <div class="sms-controls">
           <input type="date" id="smsDateInput" onchange="buildSmsText()">
-          <select id="smsPeriodSelect" style="display:none;" onchange="buildSmsText()">
+          <select id="smsPeriodSelect" style="display: none;" onchange="buildSmsText()">
             <option value="1">1교시 (08:40)</option>
             <option value="2">2교시 (09:40)</option>
             <option value="3">3교시 (10:40)</option>
@@ -1937,7 +1855,7 @@
       <!-- 출결 · 상담 기록 로그 -->
       <section class="card">
         <div class="sec-title">
-          <h2 id="logHeading">12월 4일 (금) 출결·상담</h2>
+          <h2 id="logHeading">12월 5일 (토) 출결·상담</h2>
           <button type="button" class="btn-copy" id="btnLogCopy" onclick="copyLogs(this)">기록 복사</button>
         </div>
         <div class="input-line">
@@ -3118,6 +3036,7 @@
   renderLogs();
   buildSmsText();
 </script>
+
 
 
 </body></html>
